@@ -15,7 +15,7 @@ interface AppCardProps {
 
 export function AppCard({ app }: AppCardProps) {
   return (
-    <a href={app.loc} target="_blank" rel="noopener noreferrer" className="block h-full group focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background rounded-lg">
+    <a href={app.loc} target="_blank" rel="dofollow" className="block h-full group focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background rounded-lg">
       <Card className="h-full flex flex-col overflow-hidden bg-card/80 group-hover:bg-card group-hover:border-accent transition-all duration-300 group-hover:scale-105">
         <CardHeader className="flex flex-row items-start gap-4">
           <Image
